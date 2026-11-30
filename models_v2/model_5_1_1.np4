@@ -1,0 +1,1247 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NeuroProject>
+  <NetStruct Name="NetStruct">
+    <Layer Size="5" Name="Input">
+      <ActivationFunction Type="ActivationLinear" />
+    </Layer>
+    <HiddenLayers>
+      <ActivationFunction Type="ActivationTANH" />
+      <Layer Size="1">
+        <ActivationFunction Type="ActivationTANH" />
+      </Layer>
+    </HiddenLayers>
+    <Layer Size="1" Name="Output">
+      <ActivationFunction Type="ActivationLinear" />
+    </Layer>
+  </NetStruct>
+  <TrainerConfig Type="ResilientPropagation" Name="TrainerConfig" />
+  <RandomConfig Type="AutoRandomDecorator" Name="RandomConfig" />
+  <DataProcessor Type="BatchDataProcessor" Name="DataProcessor">
+    <DataProcessor Type="SimpleFunctionalPreprocessorLogic" IsUsed="false" CorrelationSelectMode="Mean" />
+    <DataProcessor Type="LinearScale" IsUsed="true" A="-1" B="1">
+      <InC C="2.8461538461538463" D="0.05128205128205128" />
+      <InC C="1" D="2" />
+      <InC C="1" D="0.5" />
+      <InC C="1" D="2" />
+      <InC C="1" D="0.071428571428571425" />
+      <OutC C="1.0026113069591331" D="0.026113069591330459" />
+    </DataProcessor>
+  </DataProcessor>
+  <TrainingStopParams UseIterations="true" Iterations="200" UseTeachError="false" TeachError="0.01" UseTestError="false" TestError="0.01" Name="TrainingStopParams" />
+  <DataSet Name="TrainData">
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="47" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="1" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="5.8" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="42" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="12" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="70.28" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="47" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.43" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="51" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="8" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.75" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="75" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="1" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="28" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="4.31" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="65" />
+        <Data Index="1" Value="1" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="35.28" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="68" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.92" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="55" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="2.95" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="55" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="1.47" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="65" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="3" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="16" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="6.22" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="55" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="1" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="29.21" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="55" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="8" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="13.69" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="57" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.76" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="56" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="28" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="3.2" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="59" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.65" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="57" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="11.77" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="43" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="8" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="4.1" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="44" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.37" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="50" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="5.7" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="41" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.1" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="65" />
+        <Data Index="1" Value="1" />
+        <Data Index="2" Value="3" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="76.69" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="63" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.44" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="51" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="32.03" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="47" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.13" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="59" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="2" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="16" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="63.6" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="53" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="1" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="2.7" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="48" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="8" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="3.84" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="60" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.2" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="71" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="4" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="5.65" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="59" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="1" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="16" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="3.85" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="51" />
+        <Data Index="1" Value="1" />
+        <Data Index="2" Value="1" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="8" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="71.31" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="39" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.68" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="44" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="7.34" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="65" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.51" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="36" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="22" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="1.68" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="46" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="14.52" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+  </DataSet>
+  <DataSet Name="TestData">
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="49" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="0" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="0.16" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="52" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="8" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="2.02" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="63" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="2" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="12" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="17.72" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="46" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="16" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="7.98" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="46" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="1.01" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="40" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="28" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="3.85" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="38" />
+        <Data Index="1" Value="0" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="0" />
+        <Data Index="4" Value="12" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="1.3" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+    <DataRow>
+      <Array Name="Input">
+        <Data Index="0" Value="47" />
+        <Data Index="1" Value="1" />
+        <Data Index="2" Value="0" />
+        <Data Index="3" Value="1" />
+        <Data Index="4" Value="4" />
+      </Array>
+      <Array Name="Ideal">
+        <Data Index="0" Value="52.94" />
+      </Array>
+      <Array Name="Calced">
+        <Data Index="0" Value="0" />
+      </Array>
+      <Array Name="Error">
+        <Data Index="0" Value="0" />
+      </Array>
+    </DataRow>
+  </DataSet>
+  <DataSet Name="CheckData" />
+  <DataSet Name="CalcData" />
+  <ErrorGraphData Name="ErrorGraphData">
+    <DataSeries Id="TrainError">
+      <Point X="1" Y="62.008502466987558" />
+      <Point X="2" Y="42.880567232447646" />
+      <Point X="3" Y="26.809023243616831" />
+      <Point X="4" Y="26.072689021354229" />
+      <Point X="5" Y="24.738133345195795" />
+      <Point X="6" Y="21.894149884091924" />
+      <Point X="7" Y="19.654037775910048" />
+      <Point X="8" Y="21.716431584419457" />
+      <Point X="9" Y="19.397910323067293" />
+      <Point X="10" Y="18.3586797123062" />
+      <Point X="11" Y="17.690373758800408" />
+      <Point X="12" Y="16.913318284490195" />
+      <Point X="13" Y="17.707486420066822" />
+      <Point X="14" Y="16.608223976135093" />
+      <Point X="15" Y="16.273969025051574" />
+      <Point X="16" Y="16.242952410186561" />
+      <Point X="17" Y="15.544822753870355" />
+      <Point X="18" Y="15.056613914923428" />
+      <Point X="19" Y="14.681305919304702" />
+      <Point X="20" Y="14.281853340416847" />
+      <Point X="21" Y="13.983499720518966" />
+      <Point X="22" Y="15.175344167631636" />
+      <Point X="23" Y="13.934094533102332" />
+      <Point X="24" Y="14.000938404128723" />
+      <Point X="25" Y="13.871843833406905" />
+      <Point X="26" Y="13.729239422720848" />
+      <Point X="27" Y="13.671226402184955" />
+      <Point X="28" Y="13.528470885832181" />
+      <Point X="29" Y="13.44999340425144" />
+      <Point X="30" Y="13.342012567333631" />
+      <Point X="31" Y="13.223833576710009" />
+      <Point X="32" Y="13.108624630431271" />
+      <Point X="33" Y="13.060914048467362" />
+      <Point X="34" Y="12.93077329270178" />
+      <Point X="35" Y="12.79691313900299" />
+      <Point X="36" Y="12.657549024300133" />
+      <Point X="37" Y="12.660628526758122" />
+      <Point X="38" Y="12.578955738588732" />
+      <Point X="39" Y="12.535254930167254" />
+      <Point X="40" Y="12.443907055353181" />
+      <Point X="41" Y="12.386241028393208" />
+      <Point X="42" Y="12.261509028393069" />
+      <Point X="43" Y="12.140051334415409" />
+      <Point X="44" Y="12.01038566665545" />
+      <Point X="45" Y="11.866846219301614" />
+      <Point X="46" Y="11.841237914650835" />
+      <Point X="47" Y="11.899214420192198" />
+      <Point X="48" Y="11.753130330918598" />
+      <Point X="49" Y="11.65052357917215" />
+      <Point X="50" Y="11.624831875136083" />
+      <Point X="51" Y="11.6907101759855" />
+      <Point X="52" Y="11.583634585964633" />
+      <Point X="53" Y="11.514668085883795" />
+      <Point X="54" Y="11.434651212253391" />
+      <Point X="55" Y="11.343795913813306" />
+      <Point X="56" Y="11.242414631835047" />
+      <Point X="57" Y="11.303924539420358" />
+      <Point X="58" Y="11.316103958983783" />
+      <Point X="59" Y="11.18638810635488" />
+      <Point X="60" Y="11.142360119170425" />
+      <Point X="61" Y="11.139065560013622" />
+      <Point X="62" Y="11.098694546679718" />
+      <Point X="63" Y="11.057248841677406" />
+      <Point X="64" Y="11.003964297135417" />
+      <Point X="65" Y="10.943253208719874" />
+      <Point X="66" Y="10.87496468419795" />
+      <Point X="67" Y="10.804045957516504" />
+      <Point X="68" Y="10.833519289633948" />
+      <Point X="69" Y="10.759767820818926" />
+      <Point X="70" Y="10.737989113420182" />
+      <Point X="71" Y="10.772928964824754" />
+      <Point X="72" Y="10.736590569461425" />
+      <Point X="73" Y="10.712486985609209" />
+      <Point X="74" Y="10.683775755861724" />
+      <Point X="75" Y="10.684078905188215" />
+      <Point X="76" Y="10.657512484891871" />
+      <Point X="77" Y="10.631124959290068" />
+      <Point X="78" Y="10.602924982983572" />
+      <Point X="79" Y="10.595150888186849" />
+      <Point X="80" Y="10.567086626738094" />
+      <Point X="81" Y="10.537352993662147" />
+      <Point X="82" Y="10.505759618078372" />
+      <Point X="83" Y="10.473642742585415" />
+      <Point X="84" Y="10.458473206676008" />
+      <Point X="85" Y="10.449195550988289" />
+      <Point X="86" Y="10.422219470806333" />
+      <Point X="87" Y="10.38890911026972" />
+      <Point X="88" Y="10.349978652843733" />
+      <Point X="89" Y="10.30527393349665" />
+      <Point X="90" Y="10.325346717723793" />
+      <Point X="91" Y="10.301022896031542" />
+      <Point X="92" Y="10.279270370273894" />
+      <Point X="93" Y="10.225841530895215" />
+      <Point X="94" Y="10.188252927201658" />
+      <Point X="95" Y="10.145290682498805" />
+      <Point X="96" Y="10.09669393507345" />
+      <Point X="97" Y="10.042431690024925" />
+      <Point X="98" Y="9.9828518047079733" />
+      <Point X="99" Y="10.140194648126712" />
+      <Point X="100" Y="10.03008899469577" />
+      <Point X="101" Y="9.9448828016713229" />
+      <Point X="102" Y="9.9277834382982384" />
+      <Point X="103" Y="9.9846048931601388" />
+      <Point X="104" Y="9.9049742452852811" />
+      <Point X="105" Y="9.8994332505877747" />
+      <Point X="106" Y="9.90654635788363" />
+      <Point X="107" Y="9.8847841936481391" />
+      <Point X="108" Y="9.8674067731970787" />
+      <Point X="109" Y="9.8767866485845524" />
+      <Point X="110" Y="9.8677407548446112" />
+      <Point X="111" Y="9.85874157290645" />
+      <Point X="112" Y="9.8502853400371979" />
+      <Point X="113" Y="9.8382626061902325" />
+      <Point X="114" Y="9.8241949489437186" />
+      <Point X="115" Y="9.8078007588348317" />
+      <Point X="116" Y="9.78898646109407" />
+      <Point X="117" Y="9.7670737493082314" />
+      <Point X="118" Y="9.7419974795690472" />
+      <Point X="119" Y="9.71351529804179" />
+      <Point X="120" Y="9.6816389498108979" />
+      <Point X="121" Y="9.6465744259549346" />
+      <Point X="122" Y="9.7340049063951639" />
+      <Point X="123" Y="9.652274863841761" />
+      <Point X="124" Y="9.6437983539927234" />
+      <Point X="125" Y="9.6492660719944841" />
+      <Point X="126" Y="9.6358408788618153" />
+      <Point X="127" Y="9.6337867769438166" />
+      <Point X="128" Y="9.6310501576352756" />
+      <Point X="129" Y="9.6255505458139368" />
+      <Point X="130" Y="9.6208005152431824" />
+      <Point X="131" Y="9.6143731821363065" />
+      <Point X="132" Y="9.6169824234981487" />
+      <Point X="133" Y="9.6085584821554058" />
+      <Point X="134" Y="9.6035516798242568" />
+      <Point X="135" Y="9.6042654017876963" />
+      <Point X="136" Y="9.6035841090613374" />
+      <Point X="137" Y="9.600196288859296" />
+      <Point X="138" Y="9.5966237901404288" />
+      <Point X="139" Y="9.59189097967907" />
+      <Point X="140" Y="9.5862897017756072" />
+      <Point X="141" Y="9.5796794655531272" />
+      <Point X="142" Y="9.5719061805014185" />
+      <Point X="143" Y="9.56280517817781" />
+      <Point X="144" Y="9.5522074200702267" />
+      <Point X="145" Y="9.5399502615582374" />
+      <Point X="146" Y="9.52588786959892" />
+      <Point X="147" Y="9.5098618915111359" />
+      <Point X="148" Y="9.5479281761478809" />
+      <Point X="149" Y="9.51614845378599" />
+      <Point X="150" Y="9.5076879514827279" />
+      <Point X="151" Y="9.503489090530298" />
+      <Point X="152" Y="9.5028254149937332" />
+      <Point X="153" Y="9.4942792255312067" />
+      <Point X="154" Y="9.4875395738156687" />
+      <Point X="155" Y="9.4796776386331931" />
+      <Point X="156" Y="9.4705644339212167" />
+      <Point X="157" Y="9.47886297191759" />
+      <Point X="158" Y="9.474676700231015" />
+      <Point X="159" Y="9.464189258790265" />
+      <Point X="160" Y="9.4575727089771977" />
+      <Point X="161" Y="9.4498781553817324" />
+      <Point X="162" Y="9.4409946884888374" />
+      <Point X="163" Y="9.43083120197379" />
+      <Point X="164" Y="9.4193296270263964" />
+      <Point X="165" Y="9.4466335537538768" />
+      <Point X="166" Y="9.4339652510427428" />
+      <Point X="167" Y="9.4118671059954586" />
+      <Point X="168" Y="9.4095847337638485" />
+      <Point X="169" Y="9.4108967007279922" />
+      <Point X="170" Y="9.41252473205064" />
+      <Point X="171" Y="9.4103435818891938" />
+      <Point X="172" Y="9.4085389457185684" />
+      <Point X="173" Y="9.405755978133616" />
+      <Point X="174" Y="9.4031449568360674" />
+      <Point X="175" Y="9.4003710542763752" />
+      <Point X="176" Y="9.39758979775935" />
+      <Point X="177" Y="9.4010855651439122" />
+      <Point X="178" Y="9.395893643976386" />
+      <Point X="179" Y="9.3935815144110588" />
+      <Point X="180" Y="9.3911232358482248" />
+      <Point X="181" Y="9.3905958507138418" />
+      <Point X="182" Y="9.38956165263814" />
+      <Point X="183" Y="9.3887367026533664" />
+      <Point X="184" Y="9.3876435542943266" />
+      <Point X="185" Y="9.3867237791466369" />
+      <Point X="186" Y="9.3855858527152272" />
+      <Point X="187" Y="9.3840820873937112" />
+      <Point X="188" Y="9.383119575197556" />
+      <Point X="189" Y="9.3812203205254256" />
+      <Point X="190" Y="9.3790185807493174" />
+      <Point X="191" Y="9.37641232775829" />
+      <Point X="192" Y="9.373335559911359" />
+      <Point X="193" Y="9.3697161173217989" />
+      <Point X="194" Y="9.3654767897604483" />
+      <Point X="195" Y="9.36053826067525" />
+      <Point X="196" Y="9.3644706666382067" />
+      <Point X="197" Y="9.3621890603629385" />
+      <Point X="198" Y="9.3569725161011466" />
+      <Point X="199" Y="9.353410891866039" />
+      <Point X="200" Y="9.3492034602377814" />
+    </DataSeries>
+    <DataSeries Id="TestError">
+      <Point X="1" Y="55.568252420982326" />
+      <Point X="2" Y="33.192873266620552" />
+      <Point X="3" Y="15.520031302448245" />
+      <Point X="4" Y="11.404605083022828" />
+      <Point X="5" Y="11.887731129229875" />
+      <Point X="6" Y="6.344260321262837" />
+      <Point X="7" Y="4.4412918442059715" />
+      <Point X="8" Y="11.216155003653109" />
+      <Point X="9" Y="7.2138553474673488" />
+      <Point X="10" Y="7.2943422615683557" />
+      <Point X="11" Y="13.302092065948997" />
+      <Point X="12" Y="14.950595177443304" />
+      <Point X="13" Y="20.661472508243257" />
+      <Point X="14" Y="15.095729579685724" />
+      <Point X="15" Y="17.765700686122283" />
+      <Point X="16" Y="20.649953440050666" />
+      <Point X="17" Y="19.456153707140434" />
+      <Point X="18" Y="22.117296273457974" />
+      <Point X="19" Y="23.409950287003202" />
+      <Point X="20" Y="24.399306259150908" />
+      <Point X="21" Y="29.788323273017557" />
+      <Point X="22" Y="29.828290379425791" />
+      <Point X="23" Y="30.48064086185585" />
+      <Point X="24" Y="32.095909885517791" />
+      <Point X="25" Y="29.833853420304774" />
+      <Point X="26" Y="31.106947086788487" />
+      <Point X="27" Y="31.508560558670933" />
+      <Point X="28" Y="31.844284779478688" />
+      <Point X="29" Y="31.262081492407003" />
+      <Point X="30" Y="32.80199972278762" />
+      <Point X="31" Y="34.097869700106948" />
+      <Point X="32" Y="33.932488408689942" />
+      <Point X="33" Y="36.524137340451" />
+      <Point X="34" Y="35.504070781572977" />
+      <Point X="35" Y="36.19420457211352" />
+      <Point X="36" Y="37.187043514151711" />
+      <Point X="37" Y="35.9545017387586" />
+      <Point X="38" Y="38.455976353390227" />
+      <Point X="39" Y="37.573503132013386" />
+      <Point X="40" Y="38.215974206079892" />
+      <Point X="41" Y="39.852369904467807" />
+      <Point X="42" Y="39.443036920420248" />
+      <Point X="43" Y="40.206280812621429" />
+      <Point X="44" Y="41.421669813054173" />
+      <Point X="45" Y="41.713517061823893" />
+      <Point X="46" Y="43.469237940486472" />
+      <Point X="47" Y="42.334587092174807" />
+      <Point X="48" Y="42.613228631914282" />
+      <Point X="49" Y="43.151942016843762" />
+      <Point X="50" Y="44.2912123276073" />
+      <Point X="51" Y="43.673830642582331" />
+      <Point X="52" Y="44.008739184462321" />
+      <Point X="53" Y="44.5044932939176" />
+      <Point X="54" Y="44.633014183806416" />
+      <Point X="55" Y="45.100853341359013" />
+      <Point X="56" Y="45.627265724440477" />
+      <Point X="57" Y="46.333040909068437" />
+      <Point X="58" Y="45.707080775489743" />
+      <Point X="59" Y="45.965109465749784" />
+      <Point X="60" Y="46.2368306645352" />
+      <Point X="61" Y="46.281421461342951" />
+      <Point X="62" Y="46.68670749511363" />
+      <Point X="63" Y="46.771163292881248" />
+      <Point X="64" Y="47.117912901542148" />
+      <Point X="65" Y="47.530647569771027" />
+      <Point X="66" Y="48.021704076129829" />
+      <Point X="67" Y="47.92435105245405" />
+      <Point X="68" Y="48.554793159458583" />
+      <Point X="69" Y="48.4181778019828" />
+      <Point X="70" Y="48.082691597654481" />
+      <Point X="71" Y="48.425190388818869" />
+      <Point X="72" Y="48.168154418751733" />
+      <Point X="73" Y="48.234975595493133" />
+      <Point X="74" Y="48.230204084933042" />
+      <Point X="75" Y="48.518257699149189" />
+      <Point X="76" Y="48.399150405318395" />
+      <Point X="77" Y="48.475660456620957" />
+      <Point X="78" Y="48.565415612261049" />
+      <Point X="79" Y="48.515449281585887" />
+      <Point X="80" Y="48.64805953249963" />
+      <Point X="81" Y="48.751934104973195" />
+      <Point X="82" Y="48.875156729842935" />
+      <Point X="83" Y="49.021124306097008" />
+      <Point X="84" Y="49.174357177401561" />
+      <Point X="85" Y="49.229423306438683" />
+      <Point X="86" Y="49.517312580793892" />
+      <Point X="87" Y="49.388218013911946" />
+      <Point X="88" Y="49.531263426624157" />
+      <Point X="89" Y="49.70005347392145" />
+      <Point X="90" Y="50.031812027743385" />
+      <Point X="91" Y="49.858062144850471" />
+      <Point X="92" Y="50.10527687459961" />
+      <Point X="93" Y="50.171039379237079" />
+      <Point X="94" Y="50.368105357998694" />
+      <Point X="95" Y="50.603327806667487" />
+      <Point X="96" Y="50.884071515794439" />
+      <Point X="97" Y="51.219212755027769" />
+      <Point X="98" Y="51.260896287364808" />
+      <Point X="99" Y="51.030576748311141" />
+      <Point X="100" Y="51.240172938590881" />
+      <Point X="101" Y="51.234826567794492" />
+      <Point X="102" Y="51.440976039255972" />
+      <Point X="103" Y="51.752416497208252" />
+      <Point X="104" Y="51.452266178192353" />
+      <Point X="105" Y="51.615509698488552" />
+      <Point X="106" Y="51.511515849299542" />
+      <Point X="107" Y="51.569977658327261" />
+      <Point X="108" Y="51.561772233912706" />
+      <Point X="109" Y="51.708382635787089" />
+      <Point X="110" Y="51.605068792466483" />
+      <Point X="111" Y="51.640860120087474" />
+      <Point X="112" Y="51.705144087146607" />
+      <Point X="113" Y="51.765505337570538" />
+      <Point X="114" Y="51.837815958331859" />
+      <Point X="115" Y="51.923940800067193" />
+      <Point X="116" Y="51.887777413160322" />
+      <Point X="117" Y="51.9516953325282" />
+      <Point X="118" Y="51.958604033236576" />
+      <Point X="119" Y="52.0197491829453" />
+      <Point X="120" Y="52.092353189886694" />
+      <Point X="121" Y="52.178604968117327" />
+      <Point X="122" Y="52.225337773391111" />
+      <Point X="123" Y="52.317894757547755" />
+      <Point X="124" Y="52.247410221470972" />
+      <Point X="125" Y="52.201127786104095" />
+      <Point X="126" Y="52.223044366461679" />
+      <Point X="127" Y="52.273150002273916" />
+      <Point X="128" Y="52.25021125466818" />
+      <Point X="129" Y="52.24213773130063" />
+      <Point X="130" Y="52.2714449813305" />
+      <Point X="131" Y="52.291915218642835" />
+      <Point X="132" Y="52.259231027553135" />
+      <Point X="133" Y="52.280624213899976" />
+      <Point X="134" Y="52.276001609131342" />
+      <Point X="135" Y="52.308923705702469" />
+      <Point X="136" Y="52.281896833657747" />
+      <Point X="137" Y="52.28505823168387" />
+      <Point X="138" Y="52.295674700000774" />
+      <Point X="139" Y="52.303098891510338" />
+      <Point X="140" Y="52.311993736563657" />
+      <Point X="141" Y="52.3254376126269" />
+      <Point X="142" Y="52.340656736450086" />
+      <Point X="143" Y="52.358885567216618" />
+      <Point X="144" Y="52.380716435754628" />
+      <Point X="145" Y="52.406859271576259" />
+      <Point X="146" Y="52.37948657765201" />
+      <Point X="147" Y="52.388956504055926" />
+      <Point X="148" Y="52.431006152446194" />
+      <Point X="149" Y="52.382529052561196" />
+      <Point X="150" Y="52.406493481488468" />
+      <Point X="151" Y="52.378807684269276" />
+      <Point X="152" Y="52.404777394287926" />
+      <Point X="153" Y="52.398862113483432" />
+      <Point X="154" Y="52.403155155847237" />
+      <Point X="155" Y="52.408296407384306" />
+      <Point X="156" Y="52.41445420397195" />
+      <Point X="157" Y="52.405763161299255" />
+      <Point X="158" Y="52.442724790544069" />
+      <Point X="159" Y="52.446703504091928" />
+      <Point X="160" Y="52.461932510226347" />
+      <Point X="161" Y="52.480212465032153" />
+      <Point X="162" Y="52.502159033285878" />
+      <Point X="163" Y="52.528505881445554" />
+      <Point X="164" Y="52.494604522380506" />
+      <Point X="165" Y="52.485866130506778" />
+      <Point X="166" Y="52.532205990572514" />
+      <Point X="167" Y="52.539127042445543" />
+      <Point X="168" Y="52.566215279035177" />
+      <Point X="169" Y="52.5854923418221" />
+      <Point X="170" Y="52.631268209384366" />
+      <Point X="171" Y="52.587561574862363" />
+      <Point X="172" Y="52.607203569912677" />
+      <Point X="173" Y="52.626745070456124" />
+      <Point X="174" Y="52.601351667925741" />
+      <Point X="175" Y="52.587149386698975" />
+      <Point X="176" Y="52.570113460637856" />
+      <Point X="177" Y="52.557785503058319" />
+      <Point X="178" Y="52.533425931125386" />
+      <Point X="179" Y="52.548935409102114" />
+      <Point X="180" Y="52.55407487489704" />
+      <Point X="181" Y="52.565570327211951" />
+      <Point X="182" Y="52.558389994603026" />
+      <Point X="183" Y="52.547012810214767" />
+      <Point X="184" Y="52.552664187048357" />
+      <Point X="185" Y="52.54311401880021" />
+      <Point X="186" Y="52.545576529111528" />
+      <Point X="187" Y="52.543011836150214" />
+      <Point X="188" Y="52.53641497282959" />
+      <Point X="189" Y="52.534013946899464" />
+      <Point X="190" Y="52.524397841961679" />
+      <Point X="191" Y="52.514320892748977" />
+      <Point X="192" Y="52.502232126702431" />
+      <Point X="193" Y="52.487733199817313" />
+      <Point X="194" Y="52.470345195083958" />
+      <Point X="195" Y="52.449495587677632" />
+      <Point X="196" Y="52.416022258070591" />
+      <Point X="197" Y="52.407327864869835" />
+      <Point X="198" Y="52.370921276023509" />
+      <Point X="199" Y="52.398365378754242" />
+      <Point X="200" Y="52.380413696149539" />
+    </DataSeries>
+  </ErrorGraphData>
+  <TrainStatus TotalIterations="200" Name="NetData">
+    <Array Name="Weigths">
+      <Data Index="0" Value="0.93661516023683189" />
+      <Data Index="1" Value="0.067889753862956578" />
+      <Data Index="2" Value="-4.39061522041486" />
+      <Data Index="3" Value="3.5003072625664204" />
+      <Data Index="4" Value="1.6215437649281403" />
+      <Data Index="5" Value="3.1867278476708525" />
+      <Data Index="6" Value="2.9854795505732628" />
+      <Data Index="7" Value="-0.11050310784961583" />
+    </Array>
+  </TrainStatus>
+</NeuroProject>
